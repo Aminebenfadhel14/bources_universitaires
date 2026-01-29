@@ -1,0 +1,24 @@
+<form method="POST" enctype="multipart/form-data">
+  {% csrf_token %}
+
+  <input type="file" name="bac" />
+  <button name="action" value="process_bac">Process & Load BAC</button>
+
+  <input type="file" name="1ere_licence" />
+  <button name="action" value="process_licence1">Process Licence 1</button>
+
+  <input type="file" name="2eme_licence" />
+  <button name="action" value="process_licence2">Process Licence 2</button>
+
+  <input type="file" name="3eme_licence" />
+  <button name="action" value="process_licence3">Process Licence 3</button>
+
+  <input type="file" name="1ere_master" />
+  <button name="action" value="process_master1">Process Master 1</button>
+
+  <input type="file" name="2eme_master" />
+  <button name="action" value="process_master2">Process Master 2</button>
+
+  <input type="file" name="banque" />
+  <button name="action" value="process_banque">Process Banque</button>
+</form>

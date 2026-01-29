@@ -1,0 +1,98 @@
+.verification-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding: 20px;
+  box-sizing: border-box;
+  align-items: center;
+  position: relative;
+}
+
+.camera-container {
+  width: 100%;
+  max-width: 600px;
+  margin: 20px auto;
+  border: 2px solid #ccc;
+  border-radius: 15px;
+  padding: 10px;
+  position: relative;
+  background: #000;
+}
+
+.camera-video {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.verification-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255,255,255,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+  border-radius: 10px;
+}
+
+.camera-controls {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.bottom-buttons {
+  margin-top: auto;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 10px 0;
+  position: sticky; /* stays at the bottom */
+  bottom: 0;
+}
+
+.small-btn {
+  padding: 5px 10px;
+  font-size: 0.9rem;
+}
+
+/* Popup similarity result */
+.similarity-popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+  z-index: 10000;
+  text-align: center;
+  max-width: 400px;
+}
+
+.similarity-popup h3 {
+  margin-bottom: 15px;
+}
+
+.similarity-popup p {
+  margin-bottom: 10px;
+  font-size: 16px;
+  white-space: pre-line;
+}
+
+.similarity-popup button {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}

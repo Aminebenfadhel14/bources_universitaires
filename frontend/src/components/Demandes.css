@@ -1,0 +1,148 @@
+/* Conteneur principal */
+.demandes-container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 1rem;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+  border: 1px solid #f1f3f4;
+}
+
+/* Titre */
+.demandes-container h2 {
+  text-align: center;
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  background: linear-gradient(135deg, #4361ee, #7209b7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Formulaire */
+.demande-form {
+  display: flex;
+  flex-direction: column;
+  margin: 5px auto;
+  gap: 0rem;
+  background: #f8fafc;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+  border: 1px solid #f1f3f4;
+}
+
+.demande-form label {
+  font-weight: 600;
+  color: #2b2d42;
+  margin-bottom: 0.25rem;
+}
+
+.demande-form input,
+.demande-form textarea,
+.demande-form select {
+  width: 100%;
+  padding: 0.75rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.demande-form textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+
+.btn {
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #4361ee, #3a56d4);
+  color: white;
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(67,97,238,0.3);
+}
+
+/* Liste des demandes */
+.demandes-list {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.demande-card {
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  border: 1px solid #f1f3f4;
+  background: #f8f9fa;
+}
+
+.demande-card h3 {
+  margin: 0 0 0.5rem 0;
+  color: #2b2d42;
+}
+
+.demande-card p {
+  margin: 0.25rem 0;
+  color: #6c757d;
+}
+
+/* État vide */
+.no-applications {
+  text-align: center;
+  padding: 2rem;
+  border: 2px dashed #e0e0e0;
+  border-radius: 16px;
+  background: #f8fafc;
+}
+.btn-secondary {
+  background: #e0e0e0;
+  color: #333;
+  margin-right: 10px;
+}
+
+.btn-secondary:hover {
+  background: #d5d5d5;
+}
+
+.input-readonly {
+  background-color: #f1f3f4;
+  color: #555;
+  cursor: not-allowed;
+  font-weight: 600;
+}
+.input-disabled {
+  background-color: #e9ecef !important;
+  color: #555 !important;
+  font-weight: 600;
+  cursor: not-allowed;
+  border: 2px solid #e0e0e0;
+}
+.success-message {
+  background-color: #d4edda;
+  color: #155724;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-align: center;
+  border: 1px solid #c3e6cb;
+}

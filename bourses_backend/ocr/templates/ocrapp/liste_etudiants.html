@@ -1,0 +1,33 @@
+<h2>Liste des étudiants</h2>
+
+<form method="POST">
+  {% csrf_token %}
+  <select name="nom_etudiant" required>
+    <option value="">-- Choisir un étudiant --</option>
+    {% for nom in noms %}
+      <option value="{{ nom }}">{{ nom }}</option>
+    {% endfor %}
+  </select>
+  <button type="submit">Voir score & infos</button>
+</form>
+
+{% if nom %}
+  <h3>Étudiant : {{ nom }}</h3>
+  <p><strong>Moyenne académique pondérée :</strong> {{ moyenne_ponderee }}</p>
+  <p><strong>Score financier :</strong> {{ finance_score }}</p>
+  <p><strong>Score final :</strong> {{ score_final }}/100</p>
+  <p><strong>Éligible à la bourse :</strong> {{ eligible|yesno:"Oui,Non" }}</p>
+
+  <h4>Notes :</h4>
+  <ul>
+    {% for n in notes %}
+      <li>{{ n.niveau }} : {{ n.moyenne }} - {{ n.annee_scolaire }}</li>
+    {% endfor %}
+  </ul>
+
+  {% if situation %}
+    <h4>Situation financière :</h4>
+    <p>Nom : {{ situation.nom }}</p>
+    <p>Total : {{ situation.total }}</p>
+  {% endif %}
+{% endif %}

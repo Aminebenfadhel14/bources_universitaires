@@ -1,0 +1,101 @@
+/* Overlay for any popup */
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 3000;
+  animation: fadeIn 0.25s ease-out;
+}
+
+/* Scale-in animation */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Main popup box */
+.popup-container {
+  position: relative;
+  width: 700px;
+  max-width: 95%;
+  height: 700px; /* adjust as needed */
+  border-radius: 36px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: popupScale 0.3s ease-out;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.3);
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  overflow: hidden;
+}
+
+/* Inner content box */
+.popup-box {
+  width: 100%;
+  height: 100%;
+  background: #ffffff;
+  border-radius: 36px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Close button */
+.popup-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(0,0,0,0.1);
+  color: #000;
+  font-size: 20px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background 0.2s, transform 0.2s;
+  z-index: 10;
+}
+
+.popup-close:hover {
+  background: rgba(0,0,0,0.2);
+  transform: scale(1.1);
+}
+
+/* Popup scale animation */
+@keyframes popupScale {
+  from { transform: scale(0.9); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* Floating action button */
+.fab-chatbot {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: none;
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+  font-size: 26px;
+  cursor: pointer;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+  z-index: 2000;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.fab-chatbot:hover {
+  transform: scale(1.1);
+  box-shadow: 0 14px 40px rgba(79, 70, 229, 0.6);
+}

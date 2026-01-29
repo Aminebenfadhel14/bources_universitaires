@@ -1,0 +1,107 @@
+/* src/pages/MesDocuments.css */
+
+.mes-documents-container {
+  padding: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+}
+
+.mes-documents-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.mes-documents-actions {
+  text-align: right;
+  margin-bottom: 15px;
+}
+
+.mes-documents-actions button {
+  padding: 8px 16px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.mes-documents-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error-message {
+  color: #b71c1c;
+  background-color: #ffebee;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.success-message {
+  color: #1b5e20;
+  background-color: #e8f5e9;
+  padding: 6px;
+  border-radius: 6px;
+  margin-top: 5px;
+  font-size: 13px;
+}
+
+.documents-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.document-card {
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.document-card h4 {
+  margin: 0 0 5px 0;
+  font-size: 16px;
+}
+
+.document-card .filename {
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 5px;
+  word-break: break-all;
+}
+
+.document-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.document-actions button {
+  flex: 1;
+  margin-right: 5px;
+  padding: 6px;
+  font-size: 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.document-actions button:last-child {
+  margin-right: 0;
+}
+
+.document-actions button:hover {
+  opacity: 0.85;
+}
+
+.document-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

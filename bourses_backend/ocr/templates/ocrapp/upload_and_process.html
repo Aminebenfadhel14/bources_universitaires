@@ -1,0 +1,25 @@
+<form method="POST" enctype="multipart/form-data">
+    {% csrf_token %}
+
+    <label>🆔 Pièce d'identité</label>
+    <input type="file" name="piece_identite"><br><br>
+
+    <label>📊 Relevé de notes</label>
+    <input type="file" name="releve_notes"><br><br>
+
+    <label>💰 Relevé bancaire</label>
+    <input type="file" name="releve_bancaire"><br><br>
+
+    <label>🏠 Justificatif domicile</label>
+    <input type="file" name="justif_domicile"><br><br>
+
+    <label>📄 Autre document</label>
+    <input type="file" name="autre_document"><br><br>
+
+    <button type="submit">🚀 Lancer OCR + LLM</button>
+</form>
+
+{% if results %}
+<h3>🧠 Résultats LLM :</h3>
+<pre>{{ results }}</pre>
+{% endif %}
