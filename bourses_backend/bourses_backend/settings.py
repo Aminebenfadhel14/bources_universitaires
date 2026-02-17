@@ -63,9 +63,12 @@ DATABASES = {
         'ENGINE': 'django.db.backends.postgresql',
         'NAME': 'bourses_universitaires',
         'USER': 'postgres',
-        'PASSWORD': '1234',
+        'PASSWORD': '12345',
         'HOST': 'localhost',
-        'PORT': '5433',
+        'PORT': '5432',
+        'OPTIONS': {
+            'client_encoding': 'UTF8',  # ← Ajoute cette ligne
+        },
     }
 }
 
